@@ -1,17 +1,75 @@
-<h1 align="center">Hi 👋, I'm Laura</h1>
-<h3 align="center">An XR developer from the Netherlands</h3>
-
-- I’m currently working on [my portfolio](http://www.lauradelissen.com)
-
-- I’m currently learning **Unreal Engine**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/laura-delissen" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="laura-delissen" height="30" width="40" /></a>
-<a href="https://instagram.com/laura__tje" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="laura_tje" height="30" width="40" /></a>
-<a href="https://www.lauradelissen.com/" target="blank"><img align="center" src="https://staging.svgrepo.com/show/278330/internet.svg" alt="lauradelissen.com" height="30" width="40" /></a>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6C5CE7,100:00CEC9&height=220&section=header&text=Laura%20Delissen&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=XR%20Developer%20from%20the%20Netherlands&descAlignY=58" width="100%" alt="Laura Delissen, XR Developer from the Netherlands" />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://opencv.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://unity.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/unity3d/unity3d-icon.svg" alt="unity" width="40" height="40"/> </a> <a href="https://unrealengine.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/kenangundogan/fontisto/036b7eca71aab1bef8e6a0518f7329f13ed62f6b/icons/svg/brand/unreal-engine.svg" alt="unreal" width="40" height="40"/> </a> </p>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1200&color=C084FC&center=true&vCenter=true&width=650&lines=Hi%2C+welcome+to+my+GitHub!;Building+Serious+Games+with+Purpose;Creating+Interactive+Installations;Exploring+XR+%26+Immersive+Experiences;Combining+Software+%26+Creative+Technology" alt="Typing introduction" />
+</p>
 
+
+---
+
+### About Me
+
+I'm a software development student passionate about building technology with a purpose.
+
+My focus is on **serious games, interactive installations and immersive experiences**. I believe games and interactive technology can be more than entertainment: they can educate, inspire, raise awareness and create meaningful experiences.
+
+I enjoy combining software development with creative ideas to build applications that have a real-world purpose.
+
+### Areas of Interest
+
+- **Serious Games** – Interactive experiences designed for education, training and awareness.
+- **Interactive Installations** – Combining software, hardware and physical interaction.
+- **XR Development** – Exploring Virtual, Augmented and Mixed Reality.
+- **Creative Technology** – Using technology to solve problems and create meaningful experiences.
+
+---
+
+### Tech Stack
+
+**Development & XR**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=unity,unreal,godot,blender" />
+</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=cs,py,js,html,css" />
+</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,mongodb" />
+</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=arduino,raspberrypi" />
+</p>
+
+---
+
+### GitHub Statistics
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=omni&hide_border=true&count_private=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=omni&hide_border=true" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=omni&hide_border=true" />
+</p>
+
+---
+
+### Find me online
+
+<p align="center">
+  <a href="https://lauradelissen.com">
+    <img src="https://skillicons.dev/icons?i=html" width="40" alt="Portfolio" />
+  </a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="YOUR_LINKEDIN_URL">
+    <img src="https://skillicons.dev/icons?i=linkedin" width="40" alt="LinkedIn" />
+  </a>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:C084FC,100:F472B6&height=150&section=footer&text=&fontSize=28&fontColor=ffffff&animation=fadeIn&fontAlignY=65" width="100%" alt="Let's Connect" />
+</p>
