@@ -1,9 +1,9 @@
-
+<!--
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6C5CE7,100:00CEC9&height=220&section=header&text=Laura%20Delissen&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=28&desc=XR%20Developer%20from%20the%20Netherlands&descAlignY=48" width="100%" alt="Laura Delissen, XR Developer from the Netherlands" />
 </p>
 
-<!--
+
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1200&color=C084FC&center=true&vCenter=true&width=650&lines=Hi%2C+welcome+to+my+GitHub!;Building+Serious+Games+with+Purpose;Creating+Interactive+Installations;Exploring+XR+%26+Immersive+Experiences;Combining+Software+%26+Creative+Technology" alt="Typing introduction" />
 </p>
@@ -27,6 +27,7 @@ I enjoy combining software development with creative ideas to build applications
 - **Interactive Installations** – Combining software, hardware and physical interaction.
 - **XR Development** – Exploring Virtual, Augmented and Mixed Reality.
 - **Creative Technology** – Using technology to solve problems and create meaningful experiences.
+  
 
 </td>
 <td width="40%" valign="top" style="border: none;" align="right">
@@ -61,7 +62,8 @@ I enjoy combining software development with creative ideas to build applications
 </td>
 </tr>
 </table>
-
+<!--
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:C084FC,100:F472B6&height=150&section=footer&text=&fontSize=28&fontColor=ffffff&animation=fadeIn&fontAlignY=65" width="100%" alt="Let's Connect" />
 </p>
+-->
