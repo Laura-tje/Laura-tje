@@ -11,7 +11,7 @@
 
 <table border="0" style="border: none; border-collapse: collapse;">
 <tr style="border: none;">
-<td width="75%" valign="top" style="border: none;" align="left">
+<td width="60%" valign="top" style="border: none;" align="left">
 
 ### About Me
 
@@ -29,7 +29,7 @@ I enjoy combining software development with creative ideas to build applications
 - **Creative Technology** – Using technology to solve problems and create meaningful experiences.
 
 </td>
-<td width="25%" valign="top" style="border: none;" align="right">
+<td width="40%" valign="top" style="border: none;" align="right">
 
 ### Tech Stack
 
