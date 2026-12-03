@@ -61,7 +61,7 @@ I enjoy combining software development with creative ideas to build applications
 ### Find me online
 
 <p align="center">
-  <a href="https://lauradelissen.com">
+  <a href="http://lauradelissen.com">
     <img src="https://skillicons.dev/icons?i=html" width="40" alt="Portfolio" />
   </a>
   &nbsp;&nbsp;&nbsp;
